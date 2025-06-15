@@ -1,5 +1,6 @@
-[Trang chính](https://github.com/lehoangthan-cyberlab/nmap-study-project/wiki/) / Lời nói đầu
----
+| [Trang chính](https://github.com/lehoangthan-cyberlab/nmap-study-project/wiki/) / Lời nói đầu |
+|-----------------------------------------------------------------------------------------------|
+
 📘 *Bản gốc tiếng Anh: [Nmap Book - Preface](https://nmap.org/book/preface.html)* 
 
 ## Tóm tắt nội dung chương
