@@ -3,19 +3,20 @@
 
 📘 *Bản gốc tiếng Anh: [Nmap Book - Preface](https://nmap.org/book/preface.html)* 
 
-# Tóm tắt nội dung chương
-> Chương này trình bày các cách cài đặt Nmap trên các hệ điều hành phổ biến, bao gồm Linux, Windows và macOS. Ngoài ra, hướng dẫn biên dịch từ mã nguồn cũng được đề cập.
----
 
-# **Mục lục**
+# Lời nói đầu
+
+> **Tóm tắt nội dung chương**: Chương này trình bày các cách cài đặt Nmap trên các hệ điều hành phổ biến, bao gồm Linux, Windows và macOS. Ngoài ra, hướng dẫn biên dịch từ mã nguồn cũng được đề cập.
+
+## **Mục lục**
 1. [Giới Thiệu](#giới-thiệu)
 2. [Đối Tượng Người Đọc và Cấu Trúc](#đối-tượng-người-đọc-và-cấu-trúc)
 3. [Quy Ước](#quy-ước)
 4. [Tài Nguyên Khác](#tài-nguyên-khác)
-5. [Yêu Cầu Nhận Xét](#yêu-cầu-nhận-xét)
+5. [Yêu Cầu Nhận Xét](#yêu-cầu-nhận-phản-hồi)
 6. [Lời Cảm Ơn](#lời-cảm-ơn)
    - [Công Nghệ Sử Dụng Để Tạo Ra Cuốn Sách Này](#công-nghệ-sử-dụng-để-tạo-ra-cuốn-sách-này)
-7. [Tham Khảo TCP/IP](#tham-khảo-tcpip)
+7. [Tài Liệu Tham Khảo TCP/IP](#tài-liệu-tham-khảo-tcpip)
 
 ---
 
@@ -82,18 +83,129 @@ HOP RTT      ADDRESS
 
 Nmap done: 1 IP address (1 host up) scanned in 25.97 seconds
 ```
-
 ### Quy Ước Định Dạng Đặc Biệt
 
 Định dạng đặc biệt được sử dụng cho một số token nhất định, chẳng hạn như tên tệp và lệnh ứng dụng. Bảng 1 trình bày các quy ước định dạng phổ biến nhất.
 
 ### Bảng 1. Quy Ước Định Dạng
-| Loại Token          | Ví Dụ                                                       |
+| **Loại Token**          | **Ví Dụ**                                                       |
 |---------------------|-------------------------------------------------------------|
-| **Chuỗi văn bản**    | Tôi cảm thấy phấn khích hơn với các cổng ở trạng thái mở hơn là các cổng báo cáo là đóng hoặc bị lọc. |
+| **Chuỗi văn bản**    | Tôi cảm thấy phấn khích hơn với các cổng ở trạng thái mở hơn là các cổng báo cáo là đóng `closed` hoặc bị lọc `filtered`. |
 | **Tùy chọn dòng lệnh** | Một trong những tùy chọn mạnh mẽ nhưng ít được hiểu đúng của **Nmap** là `--packet-trace`. |
 | **Tên tệp**          | Sử dụng tùy chọn `-iL` với tên tệp đầu vào như `C:\net\dhcp-leases.txt` hoặc `/home/h4x/hosts-to-pwn.lst`. |
-| **Nhấn mạnh**        | Sử dụng **Nmap** từ máy tính công tác hoặc trường học để tấn công các ngân hàng và mục tiêu quân sự là một ý tưởng tồi. |
+| **Nhấn mạnh**        | Sử dụng **Nmap** từ máy tính làm việc hoặc trường học để tấn công các ngân hàng và mục tiêu quân sự là *một ý tưởng tồi*. |
 | **Lệnh ứng dụng**    | **Trinity** đã quét **Matrix** với lệnh `nmap -v -sS -O 10.2.2.2`. |
-| **Biến thay thế**    | Giả sử `<source>` là máy tính đang chạy **Nmap** và `<target>` là microsoft.com. |
+| **Biến thay thế**    | Giả sử *`<source>`* là máy tính đang chạy **Nmap** và *`<target>`* là microsoft.com. |
 
+---
+
+## Tài Nguyên Khác
+
+Mặc dù cuốn sách này là một tài liệu tham khảo quan trọng về **Nmap**, nhưng nó không phải là tài liệu duy nhất. Trang web của **Nmap** tại [https://nmap.org](https://nmap.org) không chỉ để tải về. Nó còn cung cấp tài liệu đáng kể từ các nhà phát triển **Nmap** và các bên thứ ba. Ví dụ, bạn có thể tìm thấy **Nmap Reference Guide** được dịch sang hàng chục ngôn ngữ tại đây. Các cuốn sách, video và bài viết khác về **Nmap** cũng có sẵn.
+
+Trang web chính thức của cuốn sách này là [https://nmap.org/book/](https://nmap.org/book/). Hãy truy cập vào đây để tìm thông tin về lỗi in ấn, các bản cập nhật và nhiều chương mẫu.
+
+Mọi người dùng **Nmap** nghiêm túc nên đăng ký vào danh sách thư điện tử **nmap-hackers** để nhận thông báo về **Nmap** và **Insecure.Org**. Lưu lượng thư rất ít (khoảng sáu bài đăng mỗi năm) vì danh sách này chỉ dành cho các thông báo quan trọng nhất. Các nhà phát triển và những người dùng đặc biệt đam mê cũng có thể đăng ký vào danh sách thư điện tử **nmap-dev**. Lưu lượng thư ở đây cao hơn nhiều (hàng trăm bài đăng mỗi tháng), nhưng đây là một nơi tuyệt vời để tìm hiểu và thử nghiệm các tính năng mới trước khi chúng được phát hành, cũng như học hỏi các mẹo từ những người dùng nâng cao. Thông tin đăng ký và các bản lưu trữ cho cả hai danh sách đều có sẵn tại [https://seclists.org](https://seclists.org).
+
+Mặc dù **Nmap** có thể hữu ích, nhưng nó sẽ không giải quyết tất cả các vấn đề bảo mật của bạn. Cứ vài năm một lần, tôi thực hiện một cuộc khảo sát với hàng nghìn người dùng **Nmap** để xác định các công cụ khác mà họ yêu thích. Danh sách này được đăng tải tại [https://sectools.org](https://sectools.org), một trong những trang web phổ biến nhất của tôi. Hãy đọc qua danh sách này và bạn chắc chắn sẽ tìm thấy nhiều công cụ tuyệt vời mà trước đây bạn chưa bao giờ nghe tới. Hầu hết các công cụ này đều miễn phí và mã nguồn mở.
+
+---
+
+## Yêu Cầu Nhận Phản Hồi
+
+Mặc dù tôi đã cố gắng hết sức để làm cho cuốn sách này đầy đủ, chính xác và cập nhật, nhưng chúng ta ai cũng có thể mắc sai sót. Nếu bạn phát hiện bất kỳ vấn đề nào hoặc có đề xuất để cải thiện cuốn sách này, xin vui lòng liên hệ với tôi qua email tại <fyodor@nmap.org>. Nguyên tắc mã nguồn mở của nhiều độc giả và đóng góp viên cũng có thể áp dụng cho tài liệu hướng dẫn như đối với phần mềm. Như phần tiếp theo sẽ đề cập, đã có hàng chục người rộng lượng đóng góp thời gian và kỹ năng của họ để làm cho cuốn sách này trở nên thành công.
+
+Nếu bạn có câu hỏi hoặc ý kiến về **Nmap** (chứ không phải về cuốn sách này), tốt nhất là gửi chúng tới danh sách phát triển **Nmap** như mô tả trong phần [Bugs](https://nmap.org/book/man-bugs.html).
+
+---
+
+## Lời Cảm Ơn
+
+Khi tôi lần đầu tiên đưa ra ý tưởng viết một cuốn sách về **Nmap** cho danh sách thư điện tử **nmap-hackers**, tôi đã nhận được rất nhiều gợi ý và đề nghị giúp đỡ. Cơn sóng nhiệt huyết này đã thuyết phục tôi tiếp tục dự án. Sự ngây thơ hoàn toàn của tôi về khối lượng công việc liên quan cũng góp phần vào quyết định của tôi. Đây là một công việc không hề nhỏ, nhưng điều khiến tôi tiếp tục từ chương này sang chương khác chính là một nhóm đánh giá nội bộ gọi là **nmap-writers**. Họ đã cung cấp những phản hồi vô giá, lời khuyên, và các ghi chú đánh giá chi tiết trong suốt quá trình viết. Đặc biệt, tôi muốn gửi lời cảm ơn đến những người sau:
+
+- **David Fifield** được liệt kê đầu tiên (tất cả các tên khác theo thứ tự bảng chữ cái) vì anh ấy đã giúp đỡ rất nhiều trong suốt quá trình viết cuốn sách. Anh đã giải quyết một số vấn đề kỹ thuật về DocBook, tạo ra nhiều minh họa cuối cùng từ những bản phác thảo tồi tệ của tôi, cải thiện đáng kể mục lục, giúp với việc hiệu đính, và thậm chí viết Chương 12, Hướng Dẫn Người Dùng Zenmap GUI.
+
+- **Matt Baxter** cho phép sử dụng các sơ đồ tiêu đề TCP/IP tuyệt đẹp của anh ấy (trong phần "TCP/IP Reference"). Một số sơ đồ khác trong cuốn sách này cũng được thực hiện theo phong cách đó để đồng bộ.
+
+- **Saurabh Bhasin** đã đóng góp phản hồi chi tiết một cách đều đặn.
+
+- **Mark Brewis** luôn có thể được tin cậy để đưa ra lời khuyên tốt.
+
+- **Ellen Colombo** đã giúp đỡ rất nhiều từ những ngày đầu.
+
+- **Patrick Donnelly** đã giúp cải thiện Chương 9, **Nmap Scripting Engine**.
+
+- **Brandon Enright** đã in toàn bộ cuốn sách và xem xét từng chương một.
+
+- **Brian Hatch** luôn là người hỗ trợ lớn.
+
+- **Loren Heal** là nguồn cung cấp ý tưởng liên tục.
+
+- **Lee “MadHat” Heath** đã viết phần "MadHat in Wonderland" và cũng là phiên bản sớm của phần "Grepable Output (-oG)".
+
+- **Dan Henage** đã cung cấp lời khuyên và hiệu đính nhiều chương.
+
+- **Tor Houghton** đã xem xét từng chương, có lẽ đưa ra nhiều phản hồi hơn bất kỳ ai khác.
+
+- **Doug Hoyte** đã tài liệu hóa nhiều tính năng của **Nmap** mà anh ấy đã thêm vào và cũng đảm nhận hầu hết công việc lập chỉ mục cho cuốn sách.
+
+- **Marius Huse Jacobsen** đã xem xét nhiều chương và cung cấp phản hồi chi tiết.
+
+- **Kris Katterjohn** đã thực hiện các đánh giá kỹ lưỡng cho vài chương.
+
+- **Eric Krosnes** đã gửi phản hồi kỹ thuật hữu ích và cũng thường xuyên thúc giục tôi về tiến độ của cuốn sách. Điều này rất có ích vì tôi không có một biên tập viên chính thức để làm việc đó.
+
+- **Vlad Alexa Mancini** đã thiết kế logo mắt **Nmap** cho bìa sách (và trang web **Nmap**).
+
+- **Michael Naef** đã tử tế khi xem xét nhiều chương.
+
+- **Bill Pollock** của **No Starch Press** luôn sẵn sàng cung cấp lời khuyên và trả lời các câu hỏi về việc xuất bản sách dựa trên kinh nghiệm hàng thập kỷ của ông.
+
+- **David Pybus** là một trong những người đóng góp thường xuyên nhất về ý tưởng và hiệu đính.
+
+- **Tyler Reguly** đã giúp đỡ bằng cách xem xét nhiều chương vào thời điểm rất cần thiết.
+
+- **Chuck Sterling** đã cung cấp cả lời khuyên cấp cao và việc hiệu đính chi tiết cho một số chương.
+
+- **Anders Thulin** đã cung cấp các đánh giá chi tiết cho nhiều chương.
+
+- **Bennett Todd** đã gửi hàng chục gợi ý.
+
+- **Diman Todorov** đã viết bản nháp đầu tiên của Chương 9, **Nmap Scripting Engine**.
+
+- **Catherine Tornabene** đã đọc nhiều chương và gửi phản hồi rất chi tiết.
+
+### Công Nghệ Sử Dụng Để Tạo Ra Cuốn Sách
+
+Là một tác giả của các công cụ mã nguồn mở, tôi tin tưởng mạnh mẽ vào sức mạnh và khả năng của chúng. Vì vậy, tôi đã nỗ lực sử dụng chúng mọi lúc có thể trong việc tạo ra cuốn sách này. Tôi không định viết nó trong **Microsoft Word** và sau đó xử lý bố cục với **Adobe FrameMaker**!
+
+**Nmap Network Scanning** được viết bằng trình soạn thảo văn bản **GNU Emacs** theo định dạng **DocBook XML**.
+
+Các chương miễn phí trực tuyến được tạo từ XML sử dụng **XSL Stylesheets** của **Norman Walsh** và bộ xử lý XSL **xsltproc**.
+
+Phiên bản in cũng sử dụng **stylesheets** và **xsltproc** của **Norman** nhưng xuất ra định dạng **XSL-FO**. Sau đó, một bộ xử lý **XSL-FO** được sử dụng để tạo ra một PDF. Tôi đã muốn sử dụng **Apache FOP** cho việc này, nhưng một lỗi liên quan đến chú thích ngăn cản tôi làm vậy, vì vậy tôi đã chuyển sang **RenderX XEP Engine**. **XEP** là phần mềm bản quyền, nhưng ít nhất nó chạy trên **Linux**. Tôi hy vọng sẽ chuyển lại sang **FOP** sau khi lỗi chú thích được sửa.
+
+Bố cục bìa được thực hiện với **Scribus** và (do yêu cầu định dạng của công ty in ấn) **Adobe InDesign**. Hình ảnh raster cho bìa và các minh họa bên trong được tạo bằng **The Gimp**, trong khi **Inkscape** được sử dụng cho đồ họa vector.
+
+**Subversion** được sử dụng để kiểm soát phiên bản và các chương miễn phí trên web được phục vụ bởi **Apache httpd**.
+
+---
+
+## Tài Liệu Tham Khảo TCP/IP
+
+Cuốn sách này giả định người đọc có kiến thức cơ bản về TCP/IP và các khái niệm mạng. Bạn sẽ không tìm thấy một hướng dẫn cơ bản về mô hình bảy lớp OSI hay một bản tóm tắt về Berkeley Socket API trong các trang sách này. Để có một hướng dẫn toàn diện về TCP/IP, tôi khuyên bạn nên tham khảo cuốn sách *[The TCP/IP Guide](http://www.amazon.com/dp/159327047X?tag=secbks-20)* của Charles Kozierok hoặc cuốn sách cổ điển *[TCP/IP Illustrated, Volume I](http://www.amazon.com/dp/0201633469?tag=secbks-20)* của W. Richard Stevens.
+
+Mặc dù kiến thức cơ bản về TCP/IP được kỳ vọng, nhưng ngay cả những người giỏi nhất cũng thỉnh thoảng quên đi các độ lệch byte của các trường trong tiêu đề gói tin và các cờ. Phần này cung cấp các sơ đồ tham khảo nhanh và mô tả các trường cho các giao thức **IPv4**, **TCP**, **UDP**, và **ICMP**. Những sơ đồ đẹp mắt này được sử dụng với sự cho phép của tác giả **Matt Baxter**.
+
+### Hình 1. IPv4 header
+
+![Tiêu đề IPv4](https://nmap.org/book/images/hdr/MJB-IP-Header-800x576.png)
+
+### Hình 2. TCP header
+![Tiêu đề TCP](https://github.com/user-attachments/assets/1bc95d3c-0e0e-4a57-b4bc-ec3429ef7790)
+
+### Hình 3. UDP header
+![Tiêu đề UDP](https://nmap.org/book/images/hdr/MJB-UDP-Header-800x264.png)
+
+### Hình 4. ICMP header
+![Tiêu đề ICMP](https://nmap.org/book/images/hdr/MJB-ICMP-Header-800x392.png)
