@@ -1,19 +1,23 @@
+| [Trang chính](https://github.com/lehoangthan-cyberlab/nmap-study-project/wiki/Ch%C6%B0%C6%A1ng-1.-B%E1%BA%AFt-%C4%90%E1%BA%A7u-V%E1%BB%9Bi-Nmap) / Chương 1. Bắt Đầu Với Nmap |
+|-----------------------------------------------------------------------------------------------|
+
+📘 *Bản gốc tiếng Anh: [Nmap Book - Preface](https://nmap.org/book/preface.html)* 
 # Chương 1. Bắt Đầu Với Nmap
 
 ## Mục Lục
-- Giới Thiệu
-- Tổng Quan và Minh Họa về Nmap
-- Avatar Online
-- Cứu Loài Người
-- MadHat trong Xứ Sở Kỳ Diệu
-- Các Giai Đoạn Của Một Lần Quét Nmap
-- Vấn Đề Pháp Lý
-  - Quét Cổng Không Hợp Pháp Có Phải Là Tội Phạm Không?
-  - Quét Cổng Có Thể Làm Hỏng Máy Tính/Mạng Của Mục Tiêu Không?
-  - Bản Quyền Nmap
-- Lịch Sử và Tương Lai của Nmap
-  - Lịch Sử Nmap
-  - Tương Lai Của Nmap
+1. Giới Thiệu
+2. Tổng Quan và Minh Họa về Nmap
+   1. Avatar Online
+   2. Cứu Loài Người
+   3. MadHat trong Xứ Sở Kỳ Diệu
+3. Các Giai Đoạn Của Một Lần Quét Nmap
+4. Vấn Đề Pháp Lý
+   1. Quét Cổng Không Hợp Pháp Có Phải Là Tội Phạm Không?
+   2. Quét Cổng Có Thể Làm Hỏng Máy Tính/Mạng Của Mục Tiêu Không?
+   3. Bản Quyền Nmap
+5. Lịch Sử và Tương Lai của Nmap
+   1. Lịch Sử Nmap
+   2. Tương Lai Của Nmap
 
 ## Giới Thiệu
 
